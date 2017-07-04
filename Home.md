@@ -3,7 +3,7 @@
 
 **Docker** é um projeto de código aberto que automatiza a implantação de aplicativos dentro de recipientes de software, fornecendo uma camada adicional de abstração e automação de virtualização de sistemas.
 
-“Docker é uma ferramenta que permite empacotar uma aplicação com todas as suas dependências em uma unidade padronizada para desenvolvimento de software.” [1]
+<p align='justify'>"Docker é uma ferramenta que permite empacotar uma aplicação com todas as suas dependências em uma unidade padronizada para desenvolvimento de software.” [1]
 
 ### Instalação
 
@@ -72,3 +72,9 @@ $ docker rm/rmi nome_container/nome_imagem
 | Tempo de inicialização                   | Segundos   | Alguns minutos |
 | Nível de isolamento                      | Parcial    | Total          |
 | Tamanho dos sitemas virtuais             | Muito Leve | Pesado         |
+
+#### Referências
+
+[1] Aprendendo Docker. Disponível em https://s3.novatec.com.br/capitulos/capitulo-9788575224861.pdf
+
+[2] Docker. Disponível em https://www.docker.com/
